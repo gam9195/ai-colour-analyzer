@@ -29,6 +29,8 @@ jobs:
           channel: stable
 
       - name: Install dependencies
+      - name: Generate Android project
+        run: flutter create . --platforms=android
         run: flutter pub get
 
       - name: Build APK
